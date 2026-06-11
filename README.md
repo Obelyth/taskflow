@@ -50,4 +50,4 @@ The application source is in a **private repository** under Obelyth and isn't av
 
 ## Legal
 
-Copyright © 2026 Keith Stine. All rights reserved. Proprietary — no use, copy, modification, or distribution without written permission. Privacy: [tisktask.space/privacy](https://tisktask.space/privacy).
+Copyright © 2026 Keith. All rights reserved. Proprietary — no use, copy, modification, or distribution without written permission. Privacy: [tisktask.space/privacy](https://tisktask.space/privacy).
